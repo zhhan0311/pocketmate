@@ -23,8 +23,8 @@
 
 ## 核心界面与视觉预览
 
-### 1. 独立 Windows PC 桌面客户端（一站式工作台 + 19 位原创伴侣）
-无地址栏独立桌面窗口，集成任务决策、AI 额度雷达、语音同传与会议纪要、AI 工位伴侣（原生毛绒 + Q 版二次元手绘 + CrossPet AI 娘）、赛博太卜、2.4 寸硬件虚拟屏与本机 Clack 桌宠一键开关。
+### 1. 独立 Windows PC 桌面客户端（一站式工作台 + 32 个内置形象）
+无地址栏独立桌面窗口，集成任务决策、AI 额度雷达、语音同传与会议纪要、AI 工位伴侣（毛绒立体、Q 版二次元、极简简笔画）、赛博太卜、2.4 寸硬件虚拟屏与本机 Clack 桌宠一键开关。
 
 ![讨肯 PocketMate PC 桌面客户端](assets/v22_pc_desktop_app.png)
 
@@ -33,12 +33,24 @@
 
 ![讨肯 AI 工位伴侣 Bento 控制台](assets/v22_desk_companion_ui.png)
 
-### 2. Windows 桌面伴侣 · Clack 模式（键鼠同步透明浮窗）
+#### 三画风切换与动态问候
+
+毛绒立体 6 款、Q 版二次元 13 款、极简简笔画 13 款。切换画风保留昵称、成长数据和实拍定制伙伴。新增的 6 款简笔猫狗和 7 位简笔 AI 娘均为讨肯自绘。Q 版中的 7 位 CrossPet 角色沿用 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) 署名，上善无形、ZipZipPipe、谷歌gemini吧及 [CrossPet 社区](https://github.com/lokicorvus/crosspet)。
+
+![极简简笔画图鉴与挥手问候](assets/v22_minimal_doodle_style.png)
+
+### 3. 赛博太卜
+
+点击铜钱逐爻起卦、在先天八卦盘选择上下卦，或在星纹牌阵中翻牌。下图汇集三种模式的操作画面，仅供娱乐与反思。
+
+![赛博太卜三种起卦界面](assets/v22_cyber_oracle_ui.png)
+
+### 4. Windows 桌面伴侣 · Clack 模式（键鼠同步透明浮窗）
 100% 原创桌面透明置顶伴侣，支持敲键盘同步与键帽弹跳、**默认开启隐私模式（隐藏按键字母、零按键日志）**、双宠「换班！」交接动画、DJ 摸鱼派对及一键鼠标穿透。
 
 ![讨肯桌面伴侣 Clack 模式](assets/v22_desktop_clack_pet.png)
 
-### 3. 2.4 寸墨韵卡片屏（Ink-Bento）16 款玩法矩阵
+### 5. 2.4 寸墨韵卡片屏（Ink-Bento）16 款玩法矩阵
 面向 `320×240` 实体掌机屏的零裁切、零重叠排版体系，涵盖任务审批、额度雷达、语音同传、会议纪要、赛博太卜与多机近场雷达等模块。
 
 ![墨韵卡片屏 16 款玩法总览](assets/v22_ink_bento_16applets_sheet.png)
